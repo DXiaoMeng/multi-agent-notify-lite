@@ -1,0 +1,13 @@
+.DS_Store
+*.app/
+*.dmg
+*.dmg.sha256
+.build/
+DerivedData/
+*.xcuserstate
+/Resources/tata.png
+/Previews/*
+!/Previews/lulu-motion.gif
+!/Previews/lulu-poses.png
+!/Previews/pill-expanded.png
+!/Previews/pill-decision.png

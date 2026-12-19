@@ -1,0 +1,19 @@
+多agent通知极简版（Agent Island） | macOS 14 或更高版本 | Apple 芯片与 Intel
+https://github.com/DXiaoMeng/multi-agent-notify-lite
+
+1. 将 Agent Island 拖到旁边的 Applications（应用程序）文件夹。若已在运行旧版，请先从菜单栏退出。
+2. 推出磁盘映像，从「应用程序」打开 Agent Island。灵动岛会出现在屏幕顶部，Dock 中没有图标。
+3. 按住灵动岛左右拖动可调整位置。点菜单栏的胶囊图标，选择「预览完成提醒」可测试显示效果。
+
+应用只读取这台 Mac 上 agy、Claude Code 和 Codex 的本地会话记录来判断状态，不上传会话内容。请在这台 Mac 上使用对应工具，待确认事项需回到原应用处理。
+
+本应用使用本地临时签名，未经 Apple 公证。如果公司设备限制安装或启动，请联系 IT 核准。
+
+源码与署名
+
+本项目基于 Mustafa Halabi 和 Mohammad Hammoud 的 Agents Island 源码二次开发。
+原项目采用 MIT 许可证。https://github.com/mustafahalabi/agents-island
+本版改写了面板和状态解析，加入 agy 识别、位置记忆、确认队列及露露动效。
+三种工具的图标来自 Lobe Icons。https://github.com/lobehub/lobe-icons
+在访达中右键点击 Agent Island，选择「显示包内容」，可在 Contents/Resources
+中查看 NOTICE.txt、AgentsIsland-LICENSE.txt 和 LobeHub-LICENSE.txt。

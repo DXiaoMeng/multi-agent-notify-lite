@@ -1,0 +1,23 @@
+多agent通知极简版（Agent Island）
+https://github.com/DXiaoMeng/multi-agent-notify-lite
+
+源码来源
+
+本项目基于 Mustafa Halabi 和 Mohammad Hammoud 的 Agents Island 源码二次开发。
+https://github.com/mustafahalabi/agents-island
+Copyright (c) 2026 Mustafa Halabi and Mohammad Hammoud
+原项目采用 MIT 许可证，完整版权声明和许可条款见同目录 AgentsIsland-LICENSE.txt。
+
+本版改写了顶部面板、会话状态解析和提醒逻辑，接入 Antigravity CLI 的本地记录，
+支持横向拖动、位置记忆、待确认队列、延后提醒和露露像素头像动效。
+此版本由 DXiaoMeng 独立维护。
+
+图标与角色
+
+agy、Claude Code 和 Codex 的图标取自 Lobe Icons。Codex 使用 OpenAI 图标。
+https://github.com/lobehub/lobe-icons
+Copyright (c) 2023 LobeHub
+完整 MIT 许可条款见同目录 LobeHub-LICENSE.txt。各品牌标志归各自权利人所有。
+
+小鹿露露的像素头像及由此生成的应用图标为本项目另配的角色素材，
+不属于以上两个开源项目。两份上游 MIT 许可不涵盖该角色素材。
