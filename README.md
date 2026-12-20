@@ -1,5 +1,9 @@
 # 多agent通知极简版
 
+<p align="center">
+  <img src="docs/agent-sleigh.jpg" width="540" alt="圣诞老人驾着雪橇，三只机械驯鹿从左到右分别代表 agy、Claude Code 和 Codex">
+</p>
+
 在 Mac 屏幕顶部查看 agy、Claude Code 和 Codex 的工作状态。任务完成、出错或需要回答时，灵动岛会展开提醒。点击「去确认」可回到原应用查看并决定。
 
 > **源码来源**　本项目基于 **Mustafa Halabi 和 Mohammad Hammoud** 的 [Agents Island（mustafahalabi/agents-island）](https://github.com/mustafahalabi/agents-island) 源码二次开发。上游采用 [MIT 许可证](Resources/AgentsIsland-LICENSE.txt)。本仓库由 [DXiaoMeng](https://github.com/DXiaoMeng) 独立维护。
